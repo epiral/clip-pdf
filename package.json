@@ -1,0 +1,21 @@
+{
+  "name": "@cp/pdf",
+  "version": "0.1.0",
+  "description": "PDF 解析 Clip — 文本提取 + Vision LLM 转 Markdown",
+  "type": "module",
+  "bin": {
+    "clip-pdf": "index.ts"
+  },
+  "files": [
+    "index.ts",
+    "extract.ts",
+    "render.ts",
+    "gemini.ts"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@pinixai/core": "^0.11.0",
+    "pdfjs-dist": "^4.10.38",
+    "@napi-rs/canvas": "^0.1.99"
+  }
+}

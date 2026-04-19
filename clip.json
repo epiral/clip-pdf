@@ -1,0 +1,5 @@
+{
+  "name": "@cp/pdf",
+  "version": "0.1.0",
+  "description": "PDF 解析 Clip — 文本提取 + Vision LLM 转 Markdown"
+}
